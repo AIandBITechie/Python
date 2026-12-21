@@ -1,0 +1,1515 @@
+{
+  "checks": 377,
+  "results": [
+    [
+      true,
+      "WebGL scene initialized"
+    ],
+    [
+      true,
+      "lesson/1 sample → Hello, Python!"
+    ],
+    [
+      true,
+      "lesson/1 starter not yet solved"
+    ],
+    [
+      true,
+      "lesson/1 execution trace"
+    ],
+    [
+      true,
+      "lesson/1 hint"
+    ],
+    [
+      true,
+      "lesson/1 solution"
+    ],
+    [
+      true,
+      "lesson/1 checks passed → Hello, world!"
+    ],
+    [
+      true,
+      "lesson/1 all validators"
+    ],
+    [
+      true,
+      "lesson/1 expected output"
+    ],
+    [
+      true,
+      "lesson/2 sample → River"
+    ],
+    [
+      true,
+      "lesson/2 starter not yet solved"
+    ],
+    [
+      true,
+      "lesson/2 execution trace"
+    ],
+    [
+      true,
+      "lesson/2 hint"
+    ],
+    [
+      true,
+      "lesson/2 solution"
+    ],
+    [
+      true,
+      "lesson/2 checks passed → Luna"
+    ],
+    [
+      true,
+      "lesson/2 all validators"
+    ],
+    [
+      true,
+      "lesson/2 expected output"
+    ],
+    [
+      true,
+      "lesson/3 sample → 12"
+    ],
+    [
+      true,
+      "lesson/3 starter not yet solved"
+    ],
+    [
+      true,
+      "lesson/3 execution trace"
+    ],
+    [
+      true,
+      "lesson/3 hint"
+    ],
+    [
+      true,
+      "lesson/3 solution"
+    ],
+    [
+      true,
+      "lesson/3 checks passed → 35"
+    ],
+    [
+      true,
+      "lesson/3 all validators"
+    ],
+    [
+      true,
+      "lesson/3 expected output"
+    ],
+    [
+      true,
+      "lesson/4 sample → Hello, Austin!"
+    ],
+    [
+      true,
+      "lesson/4 starter not yet solved"
+    ],
+    [
+      true,
+      "lesson/4 execution trace"
+    ],
+    [
+      true,
+      "lesson/4 hint"
+    ],
+    [
+      true,
+      "lesson/4 solution"
+    ],
+    [
+      true,
+      "lesson/4 checks passed → Hello, Dallas!"
+    ],
+    [
+      true,
+      "lesson/4 all validators"
+    ],
+    [
+      true,
+      "lesson/4 expected output"
+    ],
+    [
+      true,
+      "lesson/5 sample → 7"
+    ],
+    [
+      true,
+      "lesson/5 starter not yet solved"
+    ],
+    [
+      true,
+      "lesson/5 execution trace"
+    ],
+    [
+      true,
+      "lesson/5 hint"
+    ],
+    [
+      true,
+      "lesson/5 solution"
+    ],
+    [
+      true,
+      "lesson/5 checks passed → 12"
+    ],
+    [
+      true,
+      "lesson/5 all validators"
+    ],
+    [
+      true,
+      "lesson/5 expected output"
+    ],
+    [
+      true,
+      "lesson/6 sample → False"
+    ],
+    [
+      true,
+      "lesson/6 starter not yet solved"
+    ],
+    [
+      true,
+      "lesson/6 execution trace"
+    ],
+    [
+      true,
+      "lesson/6 hint"
+    ],
+    [
+      true,
+      "lesson/6 solution"
+    ],
+    [
+      true,
+      "lesson/6 checks passed → True"
+    ],
+    [
+      true,
+      "lesson/6 all validators"
+    ],
+    [
+      true,
+      "lesson/6 expected output"
+    ],
+    [
+      true,
+      "lesson/7 sample → Sold out"
+    ],
+    [
+      true,
+      "lesson/7 starter not yet solved"
+    ],
+    [
+      true,
+      "lesson/7 execution trace"
+    ],
+    [
+      true,
+      "lesson/7 hint"
+    ],
+    [
+      true,
+      "lesson/7 solution"
+    ],
+    [
+      true,
+      "lesson/7 checks passed → Available"
+    ],
+    [
+      true,
+      "lesson/7 all validators"
+    ],
+    [
+      true,
+      "lesson/7 expected output"
+    ],
+    [
+      true,
+      "lesson/8 sample → Cool"
+    ],
+    [
+      true,
+      "lesson/8 starter not yet solved"
+    ],
+    [
+      true,
+      "lesson/8 execution trace"
+    ],
+    [
+      true,
+      "lesson/8 hint"
+    ],
+    [
+      true,
+      "lesson/8 solution"
+    ],
+    [
+      true,
+      "lesson/8 checks passed → Warm"
+    ],
+    [
+      true,
+      "lesson/8 all validators"
+    ],
+    [
+      true,
+      "lesson/8 expected output"
+    ],
+    [
+      true,
+      "lesson/9 sample → False"
+    ],
+    [
+      true,
+      "lesson/9 starter not yet solved"
+    ],
+    [
+      true,
+      "lesson/9 execution trace"
+    ],
+    [
+      true,
+      "lesson/9 hint"
+    ],
+    [
+      true,
+      "lesson/9 solution"
+    ],
+    [
+      true,
+      "lesson/9 checks passed → True"
+    ],
+    [
+      true,
+      "lesson/9 all validators"
+    ],
+    [
+      true,
+      "lesson/9 expected output"
+    ],
+    [
+      true,
+      "lesson/10 sample → Missing"
+    ],
+    [
+      true,
+      "lesson/10 starter not yet solved"
+    ],
+    [
+      true,
+      "lesson/10 execution trace"
+    ],
+    [
+      true,
+      "lesson/10 hint"
+    ],
+    [
+      true,
+      "lesson/10 solution"
+    ],
+    [
+      true,
+      "lesson/10 checks passed → 0"
+    ],
+    [
+      true,
+      "lesson/10 all validators"
+    ],
+    [
+      true,
+      "lesson/10 expected output"
+    ],
+    [
+      true,
+      "lesson/11 sample → red"
+    ],
+    [
+      true,
+      "lesson/11 starter not yet solved"
+    ],
+    [
+      true,
+      "lesson/11 execution trace"
+    ],
+    [
+      true,
+      "lesson/11 hint"
+    ],
+    [
+      true,
+      "lesson/11 solution"
+    ],
+    [
+      true,
+      "lesson/11 checks passed → mint"
+    ],
+    [
+      true,
+      "lesson/11 all validators"
+    ],
+    [
+      true,
+      "lesson/11 expected output"
+    ],
+    [
+      true,
+      "lesson/12 sample → [3, 5]"
+    ],
+    [
+      true,
+      "lesson/12 starter not yet solved"
+    ],
+    [
+      true,
+      "lesson/12 execution trace"
+    ],
+    [
+      true,
+      "lesson/12 hint"
+    ],
+    [
+      true,
+      "lesson/12 solution"
+    ],
+    [
+      true,
+      "lesson/12 checks passed → [5, 8, 13]"
+    ],
+    [
+      true,
+      "lesson/12 all validators"
+    ],
+    [
+      true,
+      "lesson/12 expected output"
+    ],
+    [
+      true,
+      "lesson/13 sample → 2"
+    ],
+    [
+      true,
+      "lesson/13 starter not yet solved"
+    ],
+    [
+      true,
+      "lesson/13 execution trace"
+    ],
+    [
+      true,
+      "lesson/13 hint"
+    ],
+    [
+      true,
+      "lesson/13 solution"
+    ],
+    [
+      true,
+      "lesson/13 checks passed → 3"
+    ],
+    [
+      true,
+      "lesson/13 all validators"
+    ],
+    [
+      true,
+      "lesson/13 expected output"
+    ],
+    [
+      true,
+      "lesson/14 sample → 2"
+    ],
+    [
+      true,
+      "lesson/14 starter not yet solved"
+    ],
+    [
+      true,
+      "lesson/14 execution trace"
+    ],
+    [
+      true,
+      "lesson/14 hint"
+    ],
+    [
+      true,
+      "lesson/14 solution"
+    ],
+    [
+      true,
+      "lesson/14 checks passed → 3"
+    ],
+    [
+      true,
+      "lesson/14 all validators"
+    ],
+    [
+      true,
+      "lesson/14 expected output"
+    ],
+    [
+      true,
+      "lesson/15 sample → pen"
+    ],
+    [
+      true,
+      "lesson/15 starter not yet solved"
+    ],
+    [
+      true,
+      "lesson/15 execution trace"
+    ],
+    [
+      true,
+      "lesson/15 hint"
+    ],
+    [
+      true,
+      "lesson/15 solution"
+    ],
+    [
+      true,
+      "lesson/15 checks passed → 4"
+    ],
+    [
+      true,
+      "lesson/15 all validators"
+    ],
+    [
+      true,
+      "lesson/15 expected output"
+    ],
+    [
+      true,
+      "lesson/16 sample → pear\nlime"
+    ],
+    [
+      true,
+      "lesson/16 starter not yet solved"
+    ],
+    [
+      true,
+      "lesson/16 execution trace"
+    ],
+    [
+      true,
+      "lesson/16 hint"
+    ],
+    [
+      true,
+      "lesson/16 solution"
+    ],
+    [
+      true,
+      "lesson/16 checks passed → red\nblue\nmint"
+    ],
+    [
+      true,
+      "lesson/16 all validators"
+    ],
+    [
+      true,
+      "lesson/16 expected output"
+    ],
+    [
+      true,
+      "lesson/17 sample → 1\n2\n3"
+    ],
+    [
+      true,
+      "lesson/17 starter not yet solved"
+    ],
+    [
+      true,
+      "lesson/17 execution trace"
+    ],
+    [
+      true,
+      "lesson/17 hint"
+    ],
+    [
+      true,
+      "lesson/17 solution"
+    ],
+    [
+      true,
+      "lesson/17 checks passed → 2\n4\n6"
+    ],
+    [
+      true,
+      "lesson/17 all validators"
+    ],
+    [
+      true,
+      "lesson/17 expected output"
+    ],
+    [
+      true,
+      "lesson/18 sample → 7"
+    ],
+    [
+      true,
+      "lesson/18 starter not yet solved"
+    ],
+    [
+      true,
+      "lesson/18 execution trace"
+    ],
+    [
+      true,
+      "lesson/18 hint"
+    ],
+    [
+      true,
+      "lesson/18 solution"
+    ],
+    [
+      true,
+      "lesson/18 checks passed → 14"
+    ],
+    [
+      true,
+      "lesson/18 all validators"
+    ],
+    [
+      true,
+      "lesson/18 expected output"
+    ],
+    [
+      true,
+      "inspect values"
+    ],
+    [
+      true,
+      "enlarge visualization"
+    ],
+    [
+      true,
+      "exit enlarged visualization"
+    ],
+    [
+      true,
+      "enlarge editor"
+    ],
+    [
+      true,
+      "lesson/19 sample → 2\n1"
+    ],
+    [
+      true,
+      "lesson/19 starter not yet solved"
+    ],
+    [
+      true,
+      "lesson/19 execution trace"
+    ],
+    [
+      true,
+      "lesson/19 hint"
+    ],
+    [
+      true,
+      "lesson/19 solution"
+    ],
+    [
+      true,
+      "lesson/19 checks passed → 3\n2\n1\nGo!"
+    ],
+    [
+      true,
+      "lesson/19 all validators"
+    ],
+    [
+      true,
+      "lesson/19 expected output"
+    ],
+    [
+      true,
+      "lesson/20 sample → 1\n3\n4\n5"
+    ],
+    [
+      true,
+      "lesson/20 starter not yet solved"
+    ],
+    [
+      true,
+      "lesson/20 execution trace"
+    ],
+    [
+      true,
+      "lesson/20 hint"
+    ],
+    [
+      true,
+      "lesson/20 solution"
+    ],
+    [
+      true,
+      "lesson/20 checks passed → 1\n3"
+    ],
+    [
+      true,
+      "lesson/20 all validators"
+    ],
+    [
+      true,
+      "lesson/20 expected output"
+    ],
+    [
+      true,
+      "lesson/21 sample → 8"
+    ],
+    [
+      true,
+      "lesson/21 starter not yet solved"
+    ],
+    [
+      true,
+      "lesson/21 execution trace"
+    ],
+    [
+      true,
+      "lesson/21 hint"
+    ],
+    [
+      true,
+      "lesson/21 solution"
+    ],
+    [
+      true,
+      "lesson/21 checks passed → 12"
+    ],
+    [
+      true,
+      "lesson/21 all validators"
+    ],
+    [
+      true,
+      "lesson/21 expected output"
+    ],
+    [
+      true,
+      "lesson/22 sample → Hi, friend!"
+    ],
+    [
+      true,
+      "lesson/22 starter not yet solved"
+    ],
+    [
+      true,
+      "lesson/22 execution trace"
+    ],
+    [
+      true,
+      "lesson/22 hint"
+    ],
+    [
+      true,
+      "lesson/22 solution"
+    ],
+    [
+      true,
+      "lesson/22 checks passed → Hi, team!\nHi, Jo!"
+    ],
+    [
+      true,
+      "lesson/22 all validators"
+    ],
+    [
+      true,
+      "lesson/22 expected output"
+    ],
+    [
+      true,
+      "lesson/23 sample → 2\n10"
+    ],
+    [
+      true,
+      "lesson/23 starter not yet solved"
+    ],
+    [
+      true,
+      "lesson/23 execution trace"
+    ],
+    [
+      true,
+      "lesson/23 hint"
+    ],
+    [
+      true,
+      "lesson/23 solution"
+    ],
+    [
+      true,
+      "lesson/23 checks passed → 5\n10"
+    ],
+    [
+      true,
+      "lesson/23 all validators"
+    ],
+    [
+      true,
+      "lesson/23 expected output"
+    ],
+    [
+      true,
+      "lesson/24 sample → [1, 4, 9, 16]"
+    ],
+    [
+      true,
+      "lesson/24 starter not yet solved"
+    ],
+    [
+      true,
+      "lesson/24 execution trace"
+    ],
+    [
+      true,
+      "lesson/24 hint"
+    ],
+    [
+      true,
+      "lesson/24 solution"
+    ],
+    [
+      true,
+      "lesson/24 checks passed → [4, 16]"
+    ],
+    [
+      true,
+      "lesson/24 all validators"
+    ],
+    [
+      true,
+      "lesson/24 expected output"
+    ],
+    [
+      true,
+      "lesson/25 sample → ['apple', 'fig', 'lime']"
+    ],
+    [
+      true,
+      "lesson/25 starter not yet solved"
+    ],
+    [
+      true,
+      "lesson/25 execution trace"
+    ],
+    [
+      true,
+      "lesson/25 hint"
+    ],
+    [
+      true,
+      "lesson/25 solution"
+    ],
+    [
+      true,
+      "lesson/25 checks passed → ['fig', 'lime', 'apple']"
+    ],
+    [
+      true,
+      "lesson/25 all validators"
+    ],
+    [
+      true,
+      "lesson/25 expected output"
+    ],
+    [
+      true,
+      "lesson/26 sample → 5.0"
+    ],
+    [
+      true,
+      "lesson/26 starter not yet solved"
+    ],
+    [
+      true,
+      "lesson/26 execution trace"
+    ],
+    [
+      true,
+      "lesson/26 hint"
+    ],
+    [
+      true,
+      "lesson/26 solution"
+    ],
+    [
+      true,
+      "lesson/26 checks passed → 5"
+    ],
+    [
+      true,
+      "lesson/26 all validators"
+    ],
+    [
+      true,
+      "lesson/26 expected output"
+    ],
+    [
+      true,
+      "lesson/27 sample → 0"
+    ],
+    [
+      true,
+      "lesson/27 starter not yet solved"
+    ],
+    [
+      true,
+      "lesson/27 execution trace"
+    ],
+    [
+      true,
+      "lesson/27 hint"
+    ],
+    [
+      true,
+      "lesson/27 solution"
+    ],
+    [
+      true,
+      "lesson/27 checks passed → -1"
+    ],
+    [
+      true,
+      "lesson/27 all validators"
+    ],
+    [
+      true,
+      "lesson/27 expected output"
+    ],
+    [
+      true,
+      "lesson/28 sample → id,status,amount"
+    ],
+    [
+      true,
+      "lesson/28 starter not yet solved"
+    ],
+    [
+      true,
+      "lesson/28 execution trace"
+    ],
+    [
+      true,
+      "lesson/28 hint"
+    ],
+    [
+      true,
+      "lesson/28 solution"
+    ],
+    [
+      true,
+      "lesson/28 checks passed → 3"
+    ],
+    [
+      true,
+      "lesson/28 all validators"
+    ],
+    [
+      true,
+      "lesson/28 expected output"
+    ],
+    [
+      true,
+      "lesson/29 sample → 8"
+    ],
+    [
+      true,
+      "lesson/29 starter not yet solved"
+    ],
+    [
+      true,
+      "lesson/29 execution trace"
+    ],
+    [
+      true,
+      "lesson/29 hint"
+    ],
+    [
+      true,
+      "lesson/29 solution"
+    ],
+    [
+      true,
+      "lesson/29 checks passed → 15"
+    ],
+    [
+      true,
+      "lesson/29 all validators"
+    ],
+    [
+      true,
+      "lesson/29 expected output"
+    ],
+    [
+      true,
+      "lesson/30 sample → 34"
+    ],
+    [
+      true,
+      "lesson/30 starter not yet solved"
+    ],
+    [
+      true,
+      "lesson/30 execution trace"
+    ],
+    [
+      true,
+      "lesson/30 hint"
+    ],
+    [
+      true,
+      "lesson/30 solution"
+    ],
+    [
+      true,
+      "lesson/30 checks passed → 27"
+    ],
+    [
+      true,
+      "lesson/30 all validators"
+    ],
+    [
+      true,
+      "lesson/30 expected output"
+    ],
+    [
+      true,
+      "challenge/1 sample → None"
+    ],
+    [
+      true,
+      "challenge/1 starter not yet solved"
+    ],
+    [
+      true,
+      "challenge/1 execution trace"
+    ],
+    [
+      true,
+      "challenge/1 hint"
+    ],
+    [
+      true,
+      "challenge/1 solution"
+    ],
+    [
+      true,
+      "challenge/1 checks passed → 180"
+    ],
+    [
+      true,
+      "challenge/1 all validators"
+    ],
+    [
+      true,
+      "challenge/2 sample → None"
+    ],
+    [
+      true,
+      "challenge/2 starter not yet solved"
+    ],
+    [
+      true,
+      "challenge/2 execution trace"
+    ],
+    [
+      true,
+      "challenge/2 hint"
+    ],
+    [
+      true,
+      "challenge/2 solution"
+    ],
+    [
+      true,
+      "challenge/2 checks passed → 5"
+    ],
+    [
+      true,
+      "challenge/2 all validators"
+    ],
+    [
+      true,
+      "challenge/3 sample → None"
+    ],
+    [
+      true,
+      "challenge/3 starter not yet solved"
+    ],
+    [
+      true,
+      "challenge/3 execution trace"
+    ],
+    [
+      true,
+      "challenge/3 hint"
+    ],
+    [
+      true,
+      "challenge/3 solution"
+    ],
+    [
+      true,
+      "challenge/3 checks passed → Lina"
+    ],
+    [
+      true,
+      "challenge/3 all validators"
+    ],
+    [
+      true,
+      "challenge/4 sample → None"
+    ],
+    [
+      true,
+      "challenge/4 starter not yet solved"
+    ],
+    [
+      true,
+      "challenge/4 execution trace"
+    ],
+    [
+      true,
+      "challenge/4 hint"
+    ],
+    [
+      true,
+      "challenge/4 solution"
+    ],
+    [
+      true,
+      "challenge/4 checks passed → 2"
+    ],
+    [
+      true,
+      "challenge/4 all validators"
+    ],
+    [
+      true,
+      "challenge/5 sample → None"
+    ],
+    [
+      true,
+      "challenge/5 starter not yet solved"
+    ],
+    [
+      true,
+      "challenge/5 execution trace"
+    ],
+    [
+      true,
+      "challenge/5 hint"
+    ],
+    [
+      true,
+      "challenge/5 solution"
+    ],
+    [
+      true,
+      "challenge/5 checks passed → [3, 1]"
+    ],
+    [
+      true,
+      "challenge/5 all validators"
+    ],
+    [
+      true,
+      "challenge/6 sample → None"
+    ],
+    [
+      true,
+      "challenge/6 starter not yet solved"
+    ],
+    [
+      true,
+      "challenge/6 execution trace"
+    ],
+    [
+      true,
+      "challenge/6 hint"
+    ],
+    [
+      true,
+      "challenge/6 solution"
+    ],
+    [
+      true,
+      "challenge/6 checks passed → {'red': 2, 'blue': 1}"
+    ],
+    [
+      true,
+      "challenge/6 all validators"
+    ],
+    [
+      true,
+      "challenge/7 sample → None"
+    ],
+    [
+      true,
+      "challenge/7 starter not yet solved"
+    ],
+    [
+      true,
+      "challenge/7 execution trace"
+    ],
+    [
+      true,
+      "challenge/7 hint"
+    ],
+    [
+      true,
+      "challenge/7 solution"
+    ],
+    [
+      true,
+      "challenge/7 checks passed → 4.5"
+    ],
+    [
+      true,
+      "challenge/7 all validators"
+    ],
+    [
+      true,
+      "challenge/8 sample → None"
+    ],
+    [
+      true,
+      "challenge/8 starter not yet solved"
+    ],
+    [
+      true,
+      "challenge/8 execution trace"
+    ],
+    [
+      true,
+      "challenge/8 hint"
+    ],
+    [
+      true,
+      "challenge/8 solution"
+    ],
+    [
+      true,
+      "challenge/8 checks passed → 20"
+    ],
+    [
+      true,
+      "challenge/8 all validators"
+    ],
+    [
+      true,
+      "quiz requires all answers"
+    ],
+    [
+      true,
+      "full quiz score"
+    ],
+    [
+      true,
+      "one wrong answer"
+    ],
+    [
+      true,
+      "clear quiz"
+    ],
+    [
+      true,
+      "persistent checkpoints & best quiz score"
+    ],
+    [
+      true,
+      "download python-progress.json"
+    ],
+    [
+      true,
+      "guide empty"
+    ],
+    [
+      true,
+      "guide search"
+    ],
+    [
+      true,
+      "lesson search empty"
+    ],
+    [
+      true,
+      "search navigation"
+    ],
+    [
+      true,
+      "custom stdin"
+    ],
+    [
+      true,
+      "download main.py"
+    ],
+    [
+      true,
+      "download orders.csv"
+    ],
+    [
+      true,
+      "keyboard shortcut"
+    ],
+    [
+      true,
+      "output cleared"
+    ],
+    [
+      true,
+      "cancel reset"
+    ],
+    [
+      true,
+      "confirm reset"
+    ],
+    [
+      true,
+      "play check ZeroDivisionError → ZeroDivisionError on line 1 · division b"
+    ],
+    [
+      true,
+      "play check SyntaxError → SyntaxError on line 1 · '(' was never cl"
+    ],
+    [
+      true,
+      "play check NameError → NameError on line 1 · name 'unknown_name"
+    ],
+    [
+      true,
+      "play check EOFError → EOFError on line 1 · Open Input and ente"
+    ],
+    [
+      true,
+      "play check <img src=x> → <img src=x>"
+    ],
+    [
+      true,
+      "play check Limit → Limit on line 1 · Output reached 12,000 "
+    ],
+    [
+      true,
+      "play check limit → Limit on line 1 · Step limit reached. Ch"
+    ],
+    [
+      true,
+      "play check 7 → 7"
+    ],
+    [
+      true,
+      "stop execution"
+    ],
+    [
+      true,
+      "fresh worker after stop"
+    ],
+    [
+      true,
+      "empty editor"
+    ],
+    [
+      true,
+      "clear drafts"
+    ],
+    [
+      true,
+      "keep progress"
+    ],
+    [
+      true,
+      "clear progress"
+    ],
+    [
+      true,
+      "dark theme saved"
+    ],
+    [
+      true,
+      "lesson/1 @320 {\"overshoot\":0,\"clipped\":[]}"
+    ],
+    [
+      true,
+      "lesson/30 @320 {\"overshoot\":0,\"clipped\":[]}"
+    ],
+    [
+      true,
+      "play @320 {\"overshoot\":0,\"clipped\":[]}"
+    ],
+    [
+      true,
+      "challenge/8 @320 {\"overshoot\":0,\"clipped\":[]}"
+    ],
+    [
+      true,
+      "quiz @320 {\"overshoot\":0,\"clipped\":[]}"
+    ],
+    [
+      true,
+      "guide @320 {\"overshoot\":0,\"clipped\":[]}"
+    ],
+    [
+      true,
+      "progress @320 {\"overshoot\":0,\"clipped\":[]}"
+    ],
+    [
+      true,
+      "lesson/1 @390 {\"overshoot\":0,\"clipped\":[]}"
+    ],
+    [
+      true,
+      "lesson/30 @390 {\"overshoot\":0,\"clipped\":[]}"
+    ],
+    [
+      true,
+      "play @390 {\"overshoot\":0,\"clipped\":[]}"
+    ],
+    [
+      true,
+      "challenge/8 @390 {\"overshoot\":0,\"clipped\":[]}"
+    ],
+    [
+      true,
+      "quiz @390 {\"overshoot\":0,\"clipped\":[]}"
+    ],
+    [
+      true,
+      "guide @390 {\"overshoot\":0,\"clipped\":[]}"
+    ],
+    [
+      true,
+      "progress @390 {\"overshoot\":0,\"clipped\":[]}"
+    ],
+    [
+      true,
+      "lesson/1 @768 {\"overshoot\":0,\"clipped\":[]}"
+    ],
+    [
+      true,
+      "lesson/30 @768 {\"overshoot\":0,\"clipped\":[]}"
+    ],
+    [
+      true,
+      "play @768 {\"overshoot\":0,\"clipped\":[]}"
+    ],
+    [
+      true,
+      "challenge/8 @768 {\"overshoot\":0,\"clipped\":[]}"
+    ],
+    [
+      true,
+      "quiz @768 {\"overshoot\":0,\"clipped\":[]}"
+    ],
+    [
+      true,
+      "guide @768 {\"overshoot\":0,\"clipped\":[]}"
+    ],
+    [
+      true,
+      "progress @768 {\"overshoot\":0,\"clipped\":[]}"
+    ],
+    [
+      true,
+      "lesson/1 @1024 {\"overshoot\":0,\"clipped\":[]}"
+    ],
+    [
+      true,
+      "lesson/30 @1024 {\"overshoot\":0,\"clipped\":[]}"
+    ],
+    [
+      true,
+      "play @1024 {\"overshoot\":0,\"clipped\":[]}"
+    ],
+    [
+      true,
+      "challenge/8 @1024 {\"overshoot\":0,\"clipped\":[]}"
+    ],
+    [
+      true,
+      "quiz @1024 {\"overshoot\":0,\"clipped\":[]}"
+    ],
+    [
+      true,
+      "guide @1024 {\"overshoot\":0,\"clipped\":[]}"
+    ],
+    [
+      true,
+      "progress @1024 {\"overshoot\":0,\"clipped\":[]}"
+    ],
+    [
+      true,
+      "lesson/1 @1280 {\"overshoot\":0,\"clipped\":[]}"
+    ],
+    [
+      true,
+      "lesson/30 @1280 {\"overshoot\":0,\"clipped\":[]}"
+    ],
+    [
+      true,
+      "play @1280 {\"overshoot\":0,\"clipped\":[]}"
+    ],
+    [
+      true,
+      "challenge/8 @1280 {\"overshoot\":0,\"clipped\":[]}"
+    ],
+    [
+      true,
+      "quiz @1280 {\"overshoot\":0,\"clipped\":[]}"
+    ],
+    [
+      true,
+      "guide @1280 {\"overshoot\":0,\"clipped\":[]}"
+    ],
+    [
+      true,
+      "progress @1280 {\"overshoot\":0,\"clipped\":[]}"
+    ],
+    [
+      true,
+      "lesson/1 @1680 {\"overshoot\":0,\"clipped\":[]}"
+    ],
+    [
+      true,
+      "lesson/30 @1680 {\"overshoot\":0,\"clipped\":[]}"
+    ],
+    [
+      true,
+      "play @1680 {\"overshoot\":0,\"clipped\":[]}"
+    ],
+    [
+      true,
+      "challenge/8 @1680 {\"overshoot\":0,\"clipped\":[]}"
+    ],
+    [
+      true,
+      "quiz @1680 {\"overshoot\":0,\"clipped\":[]}"
+    ],
+    [
+      true,
+      "guide @1680 {\"overshoot\":0,\"clipped\":[]}"
+    ],
+    [
+      true,
+      "progress @1680 {\"overshoot\":0,\"clipped\":[]}"
+    ],
+    [
+      true,
+      "phone lesson navigation"
+    ],
+    [
+      true,
+      "console errors "
+    ]
+  ],
+  "errors": [],
+  "consoleIssues": []
+}
